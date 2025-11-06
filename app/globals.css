@@ -1,0 +1,39 @@
+/* Basic, clean styles for the app */
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: #0b1020;
+  color: #e6e9f2;
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.brand { font-size: 20px; font-weight: 700; letter-spacing: 0.2px; }
+.card { background: #121a32; border: 1px solid #22305b; border-radius: 12px; padding: 18px; }
+.input-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.label { font-size: 12px; opacity: 0.9; margin-bottom: 6px; display: block; }
+.range { width: 100%; }
+.button {
+  background: #3b82f6; color: white; border: none; padding: 10px 14px; border-radius: 10px; cursor: pointer; font-weight: 600;
+}
+.button:disabled { opacity: 0.6; cursor: not-allowed; }
+.secondary { background: transparent; border: 1px solid #2a3a6b; color: #e6e9f2; }
+.dropzone {
+  border: 2px dashed #2a3a6b; border-radius: 12px; padding: 28px; text-align: center; background: #0f1830;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 18px; }
+.item { border: 1px solid #22305b; border-radius: 12px; overflow: hidden; background: #0e152b; }
+.item-header { padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; border-bottom: 1px solid #22305b; }
+.item-body { padding: 12px; }
+.badge { font-size: 12px; opacity: 0.8; }
+.preview { width: 100%; height: 180px; object-fit: contain; background: #0b1020; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.small { font-size: 12px; opacity: 0.8; }
+.footer { margin-top: 32px; opacity: 0.7; font-size: 13px; }
+.link { color: #9eccff; text-decoration: none; }
+.link:hover { text-decoration: underline; }
